@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    color-scheme: light
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+body {
+    background: #f8fcff;
+    color: #15345c
+}
+
+.container-page {
+    width: min(1180px, calc(100% - 2rem));
+    margin-inline: auto
+}
+
+.card {
+    border: 1px solid #dceefa;
+    border-radius: 1.25rem;
+    background: white;
+    box-shadow: 0 12px 35px rgba(8, 73, 130, .08)
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 999px;
+    background: #0877c9;
+    padding: .85rem 1.35rem;
+    color: white;
+    font-weight: 800;
+    transition: .2s
+}
+
+.btn-primary:hover {
+    background: #075fa3;
+    transform: translateY(-1px)
+}
+
+.btn-primary:disabled {
+    opacity: .6;
+    cursor: not-allowed
+}
+
+.btn-light {
+    display: inline-flex;
+    border-radius: 999px;
+    background: white;
+    padding: .8rem 1.2rem;
+    color: #075fa3;
+    font-weight: 800
+}
+
+.field-label {
+    display: grid;
+    gap: .45rem;
+    font-size: .85rem;
+    font-weight: 700;
+    color: #183b63
+}
+
+.field {
+    width: 100%;
+    border: 1px solid #cfe3f2;
+    border-radius: .7rem;
+    background: white;
+    padding: .8rem .9rem;
+    color: #17375d;
+    outline: none
+}
+
+.field:focus {
+    border-color: #0877c9;
+    box-shadow: 0 0 0 3px #0877c91a
+}
