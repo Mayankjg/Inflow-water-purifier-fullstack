@@ -4,7 +4,7 @@ export default function About() {
     return <div className="container-page py-14">
         <SectionTitle eyebrow="Who we are" title="About Inflow Water" description="We help homes, businesses and industries explore dependable water treatment solutions." />
         <div className="grid items-center gap-10 md:grid-cols-2">
-            <img className="h-80 w-full rounded-3xl object-cover" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Modern company workspace" />
+            <img className="h-80 w-full rounded-3xl object-cover" src="https://images.squarespace-cdn.com/content/v1/5e8f2430609470240c1af8ca/1596463994232-MEEEFWFVOA01J5LYI4I1/IMG_0697-min.jpg?format=2500w" alt="Industrial reverse osmosis water treatment plant" />
             <div>
                 <h2 className="text-3xl font-extrabold text-deep">Clean water. Better tomorrow.</h2>
                 <p className="mt-4 leading-8 text-slate-600">Inflow is a sample company profile for a water purification business. Replace this copy with your actual company story, experience, certifications and service locations.</p>
