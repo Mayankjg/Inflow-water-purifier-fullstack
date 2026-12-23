@@ -3,7 +3,7 @@ import { services } from "@/lib/data";
 import { Wrench, Settings, Filter, HeartHandshake } from "lucide-react";
 const icons = [Wrench, Settings, Filter, HeartHandshake, Wrench, Filter];
 export default function Services() {
-    return <div className="container-page py-14">
+    return <div className="container-page py-10 md:py-12">
         <SectionTitle eyebrow="Support and care" title="Our services" description="Support options for installation, maintenance and water treatment systems." />
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{services.map(([name, desc], i) => {
             const I = icons[i];

@@ -13,10 +13,10 @@ const links = [["Knowledge Centre", "/blog"], ["Contact", "/contact"]];
 export default function Navbar() {
     const [open, setOpen] = useState(false);
     const [active, setActive] = useState<string | null>(null);
-    return <header className="sticky top-0 z-50 bg-white shadow-[0_2px_12px_rgba(7,31,52,.08)]">
-        <div className="container-page flex min-h-[100px] items-center justify-between gap-3 sm:gap-8">
+    return <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 shadow-[0_8px_28px_rgba(7,31,52,.06)] backdrop-blur-xl">
+        <div className="container-page flex min-h-[76px] items-center justify-between gap-3 sm:gap-8">
             <Link href="/" aria-label="Inflow Water Technologies home" className="block w-[min(160px,calc(100vw-5.5rem))] shrink-0 sm:w-[200px]"><img src="/InflowLogo-transparent.png" alt="Inflow Water Technologies" className="block h-auto w-full object-contain" /></Link>
-            <nav className="hidden h-[100px] items-center gap-1 lg:flex" onMouseLeave={() => setActive(null)}>
+            <nav className="hidden h-[70px] items-center gap-1 lg:flex" onMouseLeave={() => setActive(null)}>
                 {groups.map(group => <div key={group.label} className="h-full" onMouseEnter={() => setActive(group.label)}>
                     <button onClick={() => setActive(active === group.label ? null : group.label)} className={`flex h-full items-center gap-2 border-b-[3px] px-4 pt-[3px] text-sm font-semibold transition ${active === group.label ? "border-cyan-600 text-cyan-800" : "border-transparent text-slate-800 hover:text-cyan-800"}`}>{group.label}<ChevronDown size={14} /></button>
                     {active === group.label && <div className="absolute left-0 right-0 top-full border-t border-slate-100 bg-white shadow-xl"><div className="container-page grid grid-cols-[.8fr_1.2fr] gap-12 py-9"><div><p className="text-xs font-bold uppercase tracking-[.18em] text-cyan-700">{group.label}</p><h2 className="mt-3 max-w-sm text-3xl font-semibold leading-tight text-[#102f46]">Water expertise for every requirement.</h2><Link onClick={() => setActive(null)} className="mt-5 inline-flex items-center gap-2 text-sm font-bold text-cyan-800" href={group.href}>Explore {group.label}<ArrowUpRight size={16}/></Link></div><div className="grid grid-cols-2 gap-x-8">{group.items.map(([label, href])=><Link onClick={() => setActive(null)} className="border-b border-slate-100 py-4 text-sm font-semibold text-slate-700 hover:text-cyan-800" href={href} key={label}>{label}<ArrowUpRight className="ml-2 inline" size={14}/></Link>)}</div></div></div>}

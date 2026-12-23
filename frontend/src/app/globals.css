@@ -12,8 +12,9 @@ html {
 
 body {
     min-height: 100vh;
-    background: #fff;
-    color: #263a49
+    background: #f7fafb;
+    color: #263a49;
+    font-feature-settings: "ss01" on;
 }
 
 .container-page {
@@ -22,26 +23,34 @@ body {
 }
 
 .card {
-    border: 1px solid #e1e7eb;
-    border-radius: 0;
+    border: 1px solid #e3ebee;
+    border-radius: 1.1rem;
     background: #fff;
-    box-shadow: 0 8px 28px rgba(10, 42, 66, .055)
+    box-shadow: 0 12px 36px rgba(10, 42, 66, .055);
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    border-color: #b6dce3;
+    box-shadow: 0 20px 48px rgba(10, 42, 66, .1)
 }
 
 .btn-primary {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 0;
-    background: #0877c9;
+    border-radius: .7rem;
+    background: linear-gradient(135deg, #087c91, #066b9f);
     padding: .85rem 1.35rem;
     color: white;
     font-weight: 800;
-    transition: .2s
+    transition: .2s;
+    box-shadow: 0 8px 20px rgba(6, 107, 159, .18)
 }
 
 .btn-primary:hover {
-    background: #075fa3;
+    background: #075b79;
     transform: translateY(-1px)
 }
 
@@ -61,8 +70,9 @@ body {
 
 main > .container-page,
 main > div.container-page {
-    padding-top: 4rem;
-    padding-bottom: 4rem;
+    padding-top: 3rem;
+    padding-bottom: 3.5rem;
+    min-height: 0;
 }
 
 main > section:not(.inflow-hero) {
@@ -70,7 +80,7 @@ main > section:not(.inflow-hero) {
 }
 
 input, textarea, select {
-    border-radius: 0 !important;
+    border-radius: .65rem !important;
 }
 
 ::selection {
@@ -88,15 +98,32 @@ input, textarea, select {
 
 .field {
     width: 100%;
-    border: 1px solid #cfe3f2;
-    border-radius: .7rem;
-    background: white;
-    padding: .8rem .9rem;
+    border: 1px solid #d7e3e8;
+    border-radius: .65rem;
+    background: #fbfdfe;
+    padding: .85rem 1rem;
     color: #17375d;
     outline: none
 }
 
 .field:focus {
-    border-color: #0877c9;
-    box-shadow: 0 0 0 3px #0877c91a
+    border-color: #0790a7;
+    box-shadow: 0 0 0 4px #0790a71a
+}
+
+section.bg-white, section.bg-\[\#f5f8f8\], section.bg-\[\#eaf3f4\] { position: relative }
+section.bg-\[\#f5f8f8\], section.bg-\[\#eaf3f4\] { background: #f1f7f8 }
+main > div.container-page > .mb-10 { margin-bottom: 2rem }
+main > div.container-page > .mb-10 h2 { letter-spacing: -.04em }
+@media (min-width: 768px) {
+    main > .container-page, main > div.container-page { padding-top: 3.5rem; padding-bottom: 4rem }
+}
+footer { background: #092a3d !important; color: white !important; border-color: #ffffff20 !important }
+footer p, footer a { color: #b8cbd4 }
+footer h3 { color: white }
+footer a:hover { color: #67e8f9 }
+footer > div:last-child { border-color: #ffffff20 !important; color: #99b3be !important }
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important }
 }

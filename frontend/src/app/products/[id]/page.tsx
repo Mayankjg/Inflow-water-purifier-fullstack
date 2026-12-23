@@ -4,7 +4,7 @@ import { products } from "@/lib/data";
 export function generateStaticParams() { return products.map(p => ({ id: String(p.id) })) }
 export default async function ProductDetail({ params }: { params: { id: string } }) {
     const p = products.find(x => x.id === Number(params.id)); if (!p) notFound();
-    return <div className="container-page py-14">
+    return <div className="container-page py-10 md:py-12">
         <div className="grid gap-10 md:grid-cols-2">
             <div className="overflow-hidden rounded-3xl bg-blue-50">
                 <img className="h-full min-h-80 w-full object-cover" src={p.imageUrl} alt={p.name} />
