@@ -118,11 +118,11 @@ main > div.container-page > .mb-10 h2 { letter-spacing: -.04em }
 @media (min-width: 768px) {
     main > .container-page, main > div.container-page { padding-top: 3.5rem; padding-bottom: 4rem }
 }
-footer { background: #092a3d !important; color: white !important; border-color: #ffffff20 !important }
-footer p, footer a { color: #b8cbd4 }
-footer h3 { color: white }
-footer a:hover { color: #67e8f9 }
-footer > div:last-child { border-color: #ffffff20 !important; color: #99b3be !important }
+footer { background: #123b3a !important; color: white !important; border-color: #ffffff20 !important }
+footer p, footer a { color: #d1dfdb }
+footer h3 { color: #d8f36a }
+footer a:hover { color: #d8f36a }
+footer > div:last-child { border-color: #ffffff20 !important; color: #a9c0b9 !important }
 
 @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important }

@@ -32,20 +32,21 @@ export default function Home() {
         <section className="bg-white py-14 md:py-16">
             <div className="container-page">
                 <SectionTitle eyebrow="About Inflow" title="Water solutions built for every scale" description="From everyday business needs to large industrial processes, we bring thoughtful engineering and dependable support to every project." />
-                <div className="grid gap-8 lg:grid-cols-[1.1fr_.9fr] lg:items-stretch lg:gap-10">
-                    <div className="grid gap-5 sm:grid-cols-2">
+                <div className="grid gap-7 lg:grid-cols-[1.15fr_.85fr] lg:items-start lg:gap-10">
+                    <div className="grid gap-3">
                         {[
                             ["Industrial Products", "Our industrial range supports demanding water treatment requirements.\nSystems can be planned around your source water and process.\nRO plants and pre-treatment options suit different applications.\nCapacity and configuration are tailored to project needs.\nWe support installation, commissioning and ongoing care."],
                             ["Commercial Products", "Commercial systems deliver reliable treated water for daily operations.\nThey are suitable for offices, hotels, restaurants and institutions.\nChoose a configuration to match your water quality and usage.\nCompact layouts help make good use of available space.\nOur team can assist with setup and after-sales service."],
                             ["Our Vision", "We envision a future where access to better water is within reach.\nWe want homes and businesses to make informed water choices.\nWe aim to build trust through practical, responsible solutions.\nInnovation guides how we respond to changing water needs.\nOur work is focused on a healthier and more sustainable world."],
                             ["Our Mission", "We make water treatment easier to understand and choose.\nWe match solutions to each customer's source and requirements.\nWe deliver dependable equipment with careful installation.\nWe stay connected through maintenance and service support.\nEvery project is handled with care, clarity and accountability."],
                             ["Our Strengths", "Our team brings experience across water treatment applications.\nWe offer solutions for domestic, commercial and industrial use.\nThoughtful recommendations begin with your water and capacity needs.\nWe support projects from planning through commissioning.\nResponsive service helps customers care for systems over time."]
-                        ].map(([title, description]) => <article key={title} className="border-t-2 border-cyan-600 pt-4">
-                            <h3 className="text-lg font-bold text-[#123247]">{title}</h3>
-                            <p className="mt-3 whitespace-pre-line text-sm leading-6 text-slate-600">{description}</p>
+                        ].map(([title, description], index) => <article key={title} className="group flex gap-4 rounded-xl border border-slate-200 bg-white p-4 transition hover:border-cyan-200 hover:shadow-md sm:p-5">
+                            <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-cyan-50 text-xs font-extrabold text-cyan-800 transition group-hover:bg-cyan-700 group-hover:text-white">{String(index + 1).padStart(2, "0")}</span>
+                            <div><h3 className="text-base font-bold text-[#123247] sm:text-lg">{title}</h3>
+                            <p className="mt-2 whitespace-pre-line text-sm leading-6 text-slate-600">{description}</p></div>
                         </article>)}
                     </div>
-                    <div className="relative min-h-[360px] overflow-hidden rounded-2xl bg-[#092a3d] lg:min-h-full">
+                    <div className="relative h-[280px] overflow-hidden rounded-2xl bg-[#092a3d] shadow-lg sm:h-[340px] lg:sticky lg:top-24 lg:h-[360px]">
                         <img src={products.find(p => p.category === "Industrial")?.imageUrl} alt="Industrial water treatment plant with filtration equipment" className="absolute inset-0 h-full w-full object-cover" />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#071d2c]/85 via-transparent to-transparent" />
                         <div className="absolute bottom-0 left-0 p-7 text-white sm:p-9"><p className="text-xs font-bold uppercase tracking-[.2em] text-cyan-200">Engineered for scale</p><p className="mt-2 max-w-sm text-2xl font-semibold leading-tight">Reliable water treatment for demanding operations.</p></div>
