@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 310" role="img" aria-labelledby="title">
+  <title id="title">Inflow Water Technologies</title>
+  <g fill="#fff" font-family="Arial, Helvetica, sans-serif" font-weight="800">
+    <text x="28" y="190" font-size="154" letter-spacing="-5">INFL</text>
+    <text x="747" y="190" font-size="154" letter-spacing="-5">W</text>
+    <text x="30" y="284" font-size="61" letter-spacing="2">WATER TECHNOLOGIES</text>
+    <text x="1194" y="54" font-size="36" font-weight="700">TM</text>
+  </g>
+  <!-- The multicolor water drop is kept as the O in INFLOW. -->
+  <g transform="translate(548 18)">
+    <path d="M103 0C88 28 6 112 6 176c0 58 44 101 98 101s98-43 98-101C202 112 120 28 103 0Z" fill="#12a9e0"/>
+    <path d="M30 177c19-29 48-43 78-42 34 1 61 20 77 47-9 35-40 60-80 60-37 0-66-24-75-58Z" fill="#66bd45"/>
+    <path d="M14 190c25 27 55 40 91 40 38 0 68-14 91-40-8 46-44 78-92 78-47 0-82-31-90-78Z" fill="#08a9df"/>
+    <path d="M68 137c28-10 58 1 70 27 7 16 5 32-4 45-8-17-24-27-43-29-16-2-30 4-42 14 0-22 6-43 19-57Z" fill="#fff"/>
+    <path d="M81 147c20-6 43 4 50 22 5 12 3 23-3 31-8-12-20-19-35-20-11-1-22 3-31 10 2-18 7-33 19-43Z" fill="#12a9e0"/>
+  </g>
+</svg>

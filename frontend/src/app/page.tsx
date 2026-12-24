@@ -65,6 +65,23 @@ export default function Home() {
 
         <section className="bg-[#eaf3f4] py-14 md:py-16"><div className="container-page"><SectionTitle eyebrow="Our capabilities" title="A complete water care partner" description="Our team supports you from the first conversation through installation and ongoing care."/><div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{services.map(([name,desc])=><div key={name} className="rounded-xl bg-white p-5"><CheckCircle2 className="mb-3 text-cyan-700" size={21}/><h3 className="font-bold text-[#123247]">{name}</h3><p className="mt-2 text-sm leading-6 text-slate-500">{desc}</p></div>)}</div></div></section>
 
-        <section className="bg-[#092a3d] py-16 text-white md:py-20"><div className="container-page flex flex-col items-start justify-between gap-8 md:flex-row md:items-center"><div><p className="mb-3 text-xs font-bold uppercase tracking-[.2em] text-cyan-300">Let’s talk water</p><h2 className="max-w-2xl text-3xl font-semibold tracking-tight sm:text-4xl">Have a water challenge to solve?</h2><p className="mt-3 text-blue-100">Tell us what you need. We’ll help you take the next step.</p></div><Link className="inline-flex shrink-0 items-center gap-3 bg-cyan-500 px-6 py-4 text-sm font-bold text-white transition hover:bg-cyan-400" href="/inquiry">Request a consultation <ArrowRight size={17}/></Link></div></section>
+        <section className="bg-white py-12 md:py-16">
+            <div className="container-page">
+                <div className="relative overflow-hidden rounded-2xl border border-slate-200 bg-[#f5f8f8] px-6 py-8 sm:px-10 md:px-14 md:py-12">
+                    <div className="pointer-events-none absolute -right-12 -top-16 h-48 w-48 rounded-full border-[24px] border-cyan-100/70 sm:h-64 sm:w-64" />
+                    <div className="relative flex flex-col gap-7 md:flex-row md:items-center md:justify-between">
+                        <div className="flex items-start gap-4 sm:gap-6">
+                            <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-white text-cyan-700 shadow-sm sm:h-14 sm:w-14"><Droplets size={25} /></span>
+                            <div>
+                                <p className="mb-2 text-xs font-extrabold uppercase tracking-[.2em] text-cyan-700">Let’s talk water</p>
+                                <h2 className="max-w-2xl text-3xl font-semibold tracking-tight text-[#123247] sm:text-4xl">Have a water challenge to solve?</h2>
+                                <p className="mt-3 text-slate-600">Tell us what you need. We’ll help you take the next step.</p>
+                            </div>
+                        </div>
+                        <Link className="inline-flex shrink-0 items-center justify-center gap-3 rounded-lg bg-cyan-600 px-6 py-4 text-sm font-bold text-white transition hover:bg-cyan-500" href="/inquiry">Request a consultation <ArrowRight size={17}/></Link>
+                    </div>
+                </div>
+            </div>
+        </section>
     </>
 }

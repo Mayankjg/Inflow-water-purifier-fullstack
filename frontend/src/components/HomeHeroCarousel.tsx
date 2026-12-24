@@ -60,12 +60,14 @@ export default function HomeHeroCarousel() {
         window.requestAnimationFrame(() => window.requestAnimationFrame(() => setTransitionEnabled(true)));
     };
 
-    return <section className="inflow-hero relative isolate min-h-[500px] overflow-hidden bg-[#071d2c] md:min-h-[600px]">
+    return <section className="inflow-hero bg-[#f7fafb] px-4 py-5 sm:px-6 md:py-8">
+      <div className="container-page">
+       <div className="relative isolate min-h-[440px] overflow-hidden rounded-2xl bg-[#071d2c] shadow-[0_20px_55px_rgba(7,29,44,.16)] sm:rounded-3xl md:min-h-[520px]">
         <div onTransitionEnd={finishLoop} className={`absolute inset-0 flex ${transitionEnabled ? "transition-transform duration-700 ease-in-out" : ""}`} style={{ transform: `translateX(-${active * 100}%)` }} aria-live="polite">
-            {[...slides, slides[0]].map((slide, index) => <div key={`${slide.eyebrow}-${index}`} className="relative h-full min-h-[500px] w-full shrink-0 md:min-h-[600px]">
+            {[...slides, slides[0]].map((slide, index) => <div key={`${slide.eyebrow}-${index}`} className="relative h-full min-h-[440px] w-full shrink-0 md:min-h-[520px]">
                 <img src={slide.image} alt={slide.alt} className="absolute inset-0 h-full w-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-r from-[#061c2b]/95 via-[#061c2b]/70 to-[#061c2b]/15" />
-                <div className="container-page relative flex min-h-[500px] items-center py-14 md:min-h-[600px] md:py-20">
+                <div className="relative flex min-h-[440px] items-center px-7 py-14 sm:px-12 md:min-h-[520px] md:px-16 md:py-20">
                     <div className="max-w-[700px] text-white">
                         <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[.24em] text-cyan-200"><span className="h-px w-9 bg-cyan-300" />{slide.eyebrow}</p>
                         <h1 className="text-4xl font-semibold leading-[1.04] tracking-[-.04em] sm:text-5xl md:text-[64px]">{slide.title}</h1>
@@ -81,5 +83,7 @@ export default function HomeHeroCarousel() {
         <div className="absolute bottom-6 left-1/2 z-10 flex -translate-x-1/2 gap-2.5">
             {slides.map((slide, index) => <button key={slide.eyebrow} aria-label={`Go to slide ${index + 1}`} aria-current={active % slides.length === index} onClick={() => { setTransitionEnabled(true); setActive(index); }} className={`h-1.5 rounded-full transition-all ${active % slides.length === index ? "w-9 bg-cyan-300" : "w-3 bg-white/60 hover:bg-white"}`} />)}
         </div>
+       </div>
+      </div>
     </section>;
 }
